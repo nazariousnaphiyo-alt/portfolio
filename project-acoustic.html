@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abdominal Acoustic Monitoring — engineering project case study by Nazarious Naphiyo.">
+<title>Abdominal Acoustic Monitoring | Nazarious Naphiyo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="page-glow"></div>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">N<span>.</span></span><span>NAZARIOUS NAPHIYO</span></a>
+<nav class="nav"><a href="index.html#about">About</a><a href="index.html#skills">Capabilities</a><a href="index.html#projects">Projects</a><a class="nav-contact" href="index.html#contact">Contact ↗</a></nav>
+</header>
+<main class="section-wrap">
+<div class="case-hero">
+<div class="breadcrumb"><a href="index.html">Portfolio</a> / Project case study</div>
+<div class="case-kicker">02 / Patient monitoring · Wearable sensing</div>
+<h1>Abdominal Acoustic Monitoring</h1>
+<p class="case-lead">An exploratory wearable sensing concept investigating abdominal acoustic signals as a possible input for monitoring patterns associated with fecal incontinence.</p>
+<div class="case-meta"><span>CONCEPT & ELECTRONICS PROTOTYPING</span><span>Biomedical engineering</span><span>Malawi</span></div>
+</div>
+<div class="case-layout">
+<div class="case-content"><section><h2>Problem and concept</h2><p>Fecal incontinence can affect dignity, independence and quality of life. This project explores whether abdominal acoustic activity can provide a useful signal for a wearable monitoring system intended to identify patterns that may precede an episode.</p><p>The concept is being developed as a sensing and signal-conditioning investigation. It is not yet a clinically proven prediction system.</p></section><section><h2>Sensing approach</h2><p>The current exploration uses a piezoelectric disc (20–27 mm) coupled to a stethoscope-style acoustic pickup/cup. The aim is to capture low-amplitude abdominal sounds while reducing handling and environmental noise.</p><ul><li>Piezoelectric transducer for vibration/acoustic pickup.</li><li>Mechanical coupling and mounting concept to improve repeatability.</li><li>Copper-foil shielding and shielded cable under consideration to reduce interference.</li><li>Initial frequency region of interest: approximately 300–500 Hz, to be confirmed through signal characterisation.</li></ul></section><section><h2>Analogue front end and embedded processing</h2><p>The analogue front-end exploration uses a TL074 quad operational amplifier powered from a single 9 V supply. A virtual mid-supply reference around 1.65 V has also been considered in the ESP32-C3 signal-interface design so that an AC signal can be biased into the ADC input range.</p><p>Filtering, gain, biasing, input protection and ADC range must be designed together. The signal chain needs to preserve useful abdominal-sound information without saturating on motion artefacts or mains interference.</p></section><section><h2>Development and testing plan</h2><ol><li>Characterise the piezo sensor output under controlled tapping/vibration and repeatable acoustic conditions.</li><li>Measure background noise and compare shielded versus unshielded wiring.</li><li>Build and simulate the analogue gain/filter stages before connecting the microcontroller ADC.</li><li>Record representative signals and assess amplitude, frequency content and motion artefacts.</li><li>Only after bench characterisation, develop a safe and ethically reviewed human-data collection protocol.</li></ol><div class="case-callout">No validated prediction accuracy, clinical dataset or human-study result is claimed at this stage. The project remains at concept and electronics-prototyping level.</div></section><section><h2>Current status and next steps</h2><p><span class="case-status">Concept and electronics prototyping</span></p><p>Next steps include finalising the mechanical sensor coupling, completing the low-noise analogue front end, verifying ADC compatibility and building a repeatable signal dataset. Any future clinical claims would require appropriately designed studies, ethics approval and clinical validation.</p></section>
+<a class="case-back" href="index.html#projects">← Back to all projects</a></div>
+<aside class="case-aside"><h3>Project snapshot</h3><p><strong>Type:</strong> Wearable sensing concept</p><p><strong>Focus:</strong> Abdominal acoustic signal acquisition</p><p><strong>Electronics:</strong> Piezo sensor, TL074 analogue front end, ESP32-C3 exploration</p><p><strong>Status:</strong> Concept / prototyping</p><p><strong>Not claimed:</strong> Clinically validated prediction.</p></aside>
+</div>
+</main>
+<footer class="footer section-wrap case-footer"><a class="brand" href="index.html"><span class="brand-mark">N<span>.</span></span><span>NAZARIOUS NAPHIYO</span></a><span>© 2026 Nazarious Naphiyo</span><a href="#">BACK TO TOP ↑</a></footer>
+</body></html>

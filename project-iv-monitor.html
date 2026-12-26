@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IV Fluid Monitoring System — engineering project case study by Nazarious Naphiyo.">
+<title>IV Fluid Monitoring System | Nazarious Naphiyo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="page-glow"></div>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">N<span>.</span></span><span>NAZARIOUS NAPHIYO</span></a>
+<nav class="nav"><a href="index.html#about">About</a><a href="index.html#skills">Capabilities</a><a href="index.html#projects">Projects</a><a class="nav-contact" href="index.html#contact">Contact ↗</a></nav>
+</header>
+<main class="section-wrap">
+<div class="case-hero">
+<div class="breadcrumb"><a href="index.html">Portfolio</a> / Project case study</div>
+<div class="case-kicker">03 / Clinical monitoring · Embedded systems</div>
+<h1>IV Fluid Monitoring System</h1>
+<p class="case-lead">A working Arduino-based prototype using optical sensing and a display interface to explore monitoring of IV fluid level or drip-related conditions.</p>
+<div class="case-meta"><span>WORKING PROTOTYPE</span><span>Biomedical engineering</span><span>Malawi</span></div>
+</div>
+<div class="case-layout">
+<div class="case-content"><section><h2>Project overview</h2><p>This project is a working prototype exploring automated monitoring of IV fluid delivery. The aim is to detect changes in the fluid container or drip activity and provide an alert that can help draw attention to a condition requiring clinical assessment.</p><p>It is an assistive monitoring prototype, not a replacement for direct clinical observation or a certified infusion-monitoring device.</p></section><section><h2>Sensing and electronics</h2><ul><li>Arduino-based controller.</li><li>LED and LDR optical sensing arrangement, adopted during development in place of an infrared sensor approach.</li><li>OLED display using the I²C interface.</li><li>Future load-cell integration has been considered to measure container mass change as an additional sensing channel.</li></ul><p>The optical arrangement is intended to detect a change in the fluid level or optical path. Clear fluids, ambient light, container geometry and sensor alignment can affect performance, so the sensor must be calibrated for the actual setup.</p></section><section><h2>Prototype logic and verification</h2><p>The prototype firmware has explored threshold-based interpretation of the optical sensor reading to distinguish drip/no-drip or fluid-state conditions. These thresholds are implementation values under refinement, not clinically validated limits.</p><h3>Verification priorities</h3><ol><li>Test with different container shapes, fill levels and clear-fluid conditions.</li><li>Evaluate sensitivity to ambient light and sensor movement.</li><li>Measure false alarms and missed detections across repeated trials.</li><li>Compare optical readings with an independent reference measurement.</li><li>Evaluate a load-cell channel as a complementary measurement method.</li></ol><div class="case-callout">No quantified accuracy, alarm-response time or clinical outcome is claimed in this portfolio entry because a complete validation dataset has not been established.</div></section><section><h2>Current status and next steps</h2><p><span class="case-status">Working prototype</span></p><p>The prototype demonstrates the core embedded sensing approach. Further work should focus on calibration, robustness, alarm logic, enclosure design, power reliability and structured testing before any clinical use is considered.</p></section>
+<a class="case-back" href="index.html#projects">← Back to all projects</a></div>
+<aside class="case-aside"><h3>Project snapshot</h3><p><strong>Type:</strong> Clinical monitoring prototype</p><p><strong>Controller:</strong> Arduino</p><p><strong>Sensing:</strong> LED/LDR optical detection</p><p><strong>Interface:</strong> OLED over I²C</p><p><strong>Status:</strong> Working prototype; further validation required.</p></aside>
+</div>
+</main>
+<footer class="footer section-wrap case-footer"><a class="brand" href="index.html"><span class="brand-mark">N<span>.</span></span><span>NAZARIOUS NAPHIYO</span></a><span>© 2026 Nazarious Naphiyo</span><a href="#">BACK TO TOP ↑</a></footer>
+</body></html>

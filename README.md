@@ -1,29 +1,31 @@
-# Nazarious Naphiyo — Portfolio
+# Nazarious Naphiyo — Engineering Portfolio
 
-A responsive personal engineering portfolio built with plain HTML, CSS and JavaScript.
+A responsive, dark-themed portfolio for a Year 4 Biomedical Engineering student at the Malawi University of Business and Applied Sciences (MUBAS). The site highlights medical electronics, embedded systems, prototype development, technical projects and student leadership.
 
 ## Publish with GitHub Pages
+1. Extract the ZIP archive.
+2. Upload the contents of this folder to the root of the GitHub repository (not the containing folder).
+3. Replace existing files with the updated versions and add the project case-study HTML files.
+4. Commit the changes to the `main` branch.
+5. In GitHub, open **Settings → Pages** and confirm the source is `Deploy from a branch`, branch `main`, folder `/ (root)`.
+6. Allow GitHub Pages to redeploy, then refresh the published site.
 
-1. Upload the contents of this folder to the root of your public repository: `nazariousnaphiyo-alt/portfolio` (the repository owner is `naz ariousnaphiyo-alt`).
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose branch `main` and folder `/ (root)`, then save.
-5. Wait for GitHub Pages to deploy. The site should appear at:
-   `https://nazariousnaphiyo-alt.github.io/portfolio/`
+## Included files
+- `index.html` — portfolio homepage
+- `styles.css` — responsive styling
+- `script.js` — navigation and small interface behaviours
+- `project-moms.html` — MOMS neonatal incubator prototype case study
+- `project-acoustic.html` — abdominal acoustic monitoring concept
+- `project-iv-monitor.html` — IV fluid monitoring prototype
+- `project-water-controller.html` — automated water-level controller prototype
+- `project-voltix.html` — early-stage crop-drying concept
 
-## Before publishing
+## Current evidence status
+This version uses text and CSS illustrations only. Actual project photographs, schematics, PCB layouts, simulation screenshots and test evidence have not yet been added. They should be inserted after the project media folders are supplied and reviewed.
 
-- Confirm the project descriptions and statuses are accurate.
-- Replace the LinkedIn placeholder with your actual profile URL.
-- Add a professional email address and CV if you want them displayed.
-- Add real project photographs, schematics, PCB renders and demo videos in `assets/`.
-- Correct any details that have changed since this draft was prepared.
+Project statuses are intentionally differentiated: prototype development, working prototype, concept/prototyping and early concept. No medical device certification, clinical validation or unverified performance figures are claimed. Design targets are labelled as targets rather than achieved results.
 
-## Files
-
-- `index.html` — page content
-- `styles.css` — responsive visual design
-- `script.js` — mobile navigation and current year
-- `assets/` — add project images and supporting media
-
-This portfolio describes prototypes and concepts; it does not claim that any project is a certified medical device.
+## Contact
+- Email: nazariousnaphiyo@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nazarious-naphiyo-a3806524b/
+- GitHub: https://github.com/nazariousnaphiyo-alt
