@@ -134,3 +134,53 @@ body:before{
 .skill-card:hover{transform:translateY(-5px);border-color:rgba(255,143,163,.5);box-shadow:0 15px 30px rgba(0,0,0,.2)}
 @media(max-width:600px){.nav{background:#1b121b}.hero-actions,.contact-actions{flex-wrap:wrap}.text-link{min-height:46px;padding:0 15px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Vaccine cooling box project artwork */
+.art-vaccine{background:radial-gradient(circle at 50% 48%,#653044,#1d121b 72%)}
+.cooler-illustration{width:178px;height:116px;position:relative;filter:drop-shadow(0 18px 18px #0008);transform:perspective(420px) rotateX(-7deg) rotateY(-9deg);animation:coolerFloat 5s ease-in-out infinite}
+.cooler-lid{position:absolute;left:7px;top:5px;width:164px;height:28px;border:2px solid #f2a4b5;background:linear-gradient(135deg,#d95d79,#7c304b);transform:skewY(-8deg);border-radius:7px 7px 2px 2px}
+.cooler-body{position:absolute;left:14px;top:29px;width:150px;height:76px;border:2px solid #e58ca2;background:linear-gradient(145deg,#5a263c,#291723);border-radius:3px 3px 10px 10px;box-shadow:inset 0 0 22px #ff9db51c;display:grid;place-items:center}
+.cooler-body:before{content:"";position:absolute;left:12px;right:12px;top:9px;height:4px;background:#f5a5b7;border-radius:4px;opacity:.65}
+.cooler-cross{font-size:43px;font-weight:800;line-height:1;color:#ffc2ce;text-shadow:0 0 18px #ff8da8aa}
+.cooler-body i{position:absolute;right:-8px;top:20px;width:8px;height:27px;border:1px solid #f2a4b5;border-left:0;border-radius:0 4px 4px 0}
+.cooler-base{position:absolute;left:25px;bottom:0;width:128px;height:7px;background:#e58ca2;border-radius:0 0 5px 5px}
+@keyframes coolerFloat{0%,100%{transform:perspective(420px) rotateX(-7deg) rotateY(-9deg) translateY(0)}50%{transform:perspective(420px) rotateX(-7deg) rotateY(-9deg) translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){.cooler-illustration{animation:none}}
+
+/* V6 refinement: green project artwork, larger bronze project labels, green action buttons */
+:root{--accent:#76d6ad;--rose:#76d6ad}
+.gradient-text{background:linear-gradient(100deg,#8de0b8,#d6b77b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow,.section-label,.pulse,.live-dot,.nav .nav-contact,.nav a:hover,.footer a:hover{color:#8bdab4}
+.pulse,.live-dot{background:#8bdab4;box-shadow:0 0 14px rgba(139,218,180,.7)}
+.button-primary{background:linear-gradient(135deg,#8ce0b5,#45b987 72%,#27865f);color:#071711;border:1px solid rgba(197,255,222,.55);box-shadow:0 4px 0 #185b42,0 10px 24px rgba(69,185,135,.2)}
+.button-primary:hover{box-shadow:0 7px 0 #185b42,0 16px 30px rgba(69,185,135,.32)}
+.button-quiet:hover{border-color:#8bdab4;color:#8bdab4}
+.text-link{min-height:48px;margin-top:18px;padding:0 18px;border-radius:8px;color:#071711;font-size:11px;font-weight:800;letter-spacing:.035em;text-decoration:none;text-transform:uppercase;background:linear-gradient(135deg,#9be7bf,#58c997 70%,#329c70);border:1px solid rgba(213,255,230,.6);box-shadow:0 4px 0 #1b684a,0 10px 22px rgba(69,185,135,.2);transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.text-link:after{content:"↗";font-size:16px;line-height:1;transition:transform .2s ease}
+.text-link:hover{color:#06140d;transform:translateY(-4px);filter:brightness(1.08);box-shadow:0 7px 0 #1b684a,0 16px 28px rgba(69,185,135,.32)}
+.text-link:hover:after{transform:translate(3px,-2px)}
+.text-link:active{transform:translateY(2px);box-shadow:0 2px 0 #1b684a}
+/* Larger, clearly differentiated project number/category labels */
+.art-label{font-size:11px;font-weight:800;letter-spacing:1.35px;color:#d6b477;background:rgba(25,20,13,.58);border:1px solid rgba(214,180,119,.45);border-radius:5px;padding:8px 10px;box-shadow:0 5px 16px rgba(0,0,0,.22)}
+.art-code{color:#a6cbb4}
+/* Restore a calm biomedical/engineering green across all project illustrations */
+.art-moms{background:radial-gradient(circle at 50% 50%,#315b49,#12231e 68%)}
+.incubator-illustration{border-color:#a4d9b7;background:rgba(164,217,183,.12);box-shadow:0 0 45px rgba(118,214,173,.16)}
+.incubator-top{background:#8bdab4}.incubator-body span{border-bottom-color:#c9ead4}.incubator-body i{background:#8bdab4;box-shadow:0 0 15px #8bdab4}.incubator-stand{border-color:#a4d9b7}
+.art-sensor{background:radial-gradient(circle,#315b4b,#111f1b 72%)}
+.waveform span{background:#8bdab4;box-shadow:0 0 12px rgba(139,218,180,.45)}
+.sensor-orb{border-color:rgba(139,218,180,.55);color:#c8eed7}
+.art-iv{background:radial-gradient(circle,#355d4b,#14221b 72%)}
+.iv-bag{border-color:#a8d8b7;background:rgba(164,217,183,.10)}
+.iv-fluid{background:rgba(118,214,173,.38)}.iv-drop{background:#8bdab4}.iv-line{background:#a8d8b7}
+.art-control{background:radial-gradient(circle,#355a47,#142019 72%)}
+.control-panel{border-color:#a4d9b7;background:#1c3428}.control-panel span{background:#8bdab4}.control-panel span:nth-child(2){background:#d6b477}.control-panel span:nth-child(3){background:#b8d8a4}.control-panel b{color:#d2edda}
+.art-voltix{background:linear-gradient(#385d4c,#17271f)}
+.greenhouse{border-color:#a8d8b7}.greenhouse:before{border-color:#a8d8b7;background:rgba(164,217,183,.10)}.greenhouse i{background:#8bdab4}
+.sun{background:#d6b477;box-shadow:0 0 40px rgba(214,180,119,.38)}
+.art-vaccine{background:radial-gradient(circle at 50% 48%,#3a604d,#14221c 72%)}
+.cooler-lid{border-color:#b7d9a7;background:linear-gradient(135deg,#789c67,#3c654b)}
+.cooler-body{border-color:#a4d9b7;background:linear-gradient(145deg,#31563e,#192b20);box-shadow:inset 0 0 22px rgba(139,218,180,.12)}
+.cooler-body:before{background:#c8e4b6}.cooler-cross{color:#d6e9c9;text-shadow:0 0 18px rgba(139,218,180,.5)}.cooler-body i{border-color:#a4d9b7}.cooler-base{background:#a4d9b7}
+.project-card:hover{border-color:rgba(139,218,180,.55)}
+@media(max-width:600px){.art-label{font-size:10px;padding:7px 8px;letter-spacing:1px}.text-link{min-height:48px;padding:0 15px;font-size:10px}}

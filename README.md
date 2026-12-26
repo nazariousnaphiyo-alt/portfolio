@@ -29,3 +29,6 @@ Project statuses are intentionally differentiated: prototype development, workin
 - Email: nazariousnaphiyo@gmail.com
 - LinkedIn: https://www.linkedin.com/in/nazarious-naphiyo-a3806524b/
 - GitHub: https://github.com/nazariousnaphiyo-alt
+
+## Vaccine Cooling Box
+Added a dedicated case-study page for the vaccine cooling box design exploration. It documents the nominal 10 L concept, Peltier and 12 V compressor approaches, PCM thermal buffering, design considerations and a proposed verification plan. The entry clearly identifies the work as design exploration and does not claim validated vaccine-storage performance.
