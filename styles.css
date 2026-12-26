@@ -184,3 +184,19 @@ body:before{
 .cooler-body:before{background:#c8e4b6}.cooler-cross{color:#d6e9c9;text-shadow:0 0 18px rgba(139,218,180,.5)}.cooler-body i{border-color:#a4d9b7}.cooler-base{background:#a4d9b7}
 .project-card:hover{border-color:rgba(139,218,180,.55)}
 @media(max-width:600px){.art-label{font-size:10px;padding:7px 8px;letter-spacing:1px}.text-link{min-height:48px;padding:0 15px;font-size:10px}}
+
+
+/* V7 technical skills section: six clear capability cards */
+#skills .capability-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#skills .skill-card{position:relative;min-height:285px;padding:25px 23px 22px;overflow:hidden;background:linear-gradient(145deg,rgba(27,43,36,.96),rgba(13,22,19,.98));border-color:rgba(139,218,180,.20)}
+#skills .skill-card:before{content:"";position:absolute;width:130px;height:130px;right:-60px;top:-65px;border-radius:50%;background:radial-gradient(circle,rgba(139,218,180,.12),transparent 70%);pointer-events:none}
+#skills .skill-index{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9px;background:rgba(214,180,119,.13);border:1px solid rgba(214,180,119,.35);color:#dfbf87;font-size:12px;font-weight:700}
+#skills .skill-symbol{position:absolute;right:22px;top:19px;color:#8bdab4;font-size:28px;line-height:1;opacity:.9}
+#skills .skill-card h3{font-size:17px;line-height:1.35;margin:22px 0 9px;max-width:250px}
+#skills .skill-card p{font-size:11px;min-height:62px;margin:0;color:#a0b2a8}
+#skills .tags{margin-top:17px;gap:7px}
+#skills .tags span{font-size:9px;padding:5px 8px;border-color:rgba(139,218,180,.23);color:#c0d7ca;background:rgba(139,218,180,.045)}
+#skills .skill-card:hover{transform:translateY(-6px);border-color:rgba(139,218,180,.55);box-shadow:0 18px 34px rgba(0,0,0,.25),0 0 24px rgba(139,218,180,.06)}
+.skills-note{margin:20px 0 0;color:#7f9488;font-size:10px;letter-spacing:.15px}
+@media(max-width:850px){#skills .capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#skills .capability-grid{grid-template-columns:1fr}#skills .skill-card{min-height:0;padding:22px}#skills .skill-card p{min-height:0}}

@@ -19,6 +19,7 @@ A responsive, dark-themed portfolio for a Year 4 Biomedical Engineering student 
 - `project-iv-monitor.html` — IV fluid monitoring prototype
 - `project-water-controller.html` — automated water-level controller prototype
 - `project-voltix.html` — early-stage crop-drying concept
+- `project-vaccine-cooler.html` — vaccine cooling box design exploration
 
 ## Current evidence status
 This version uses text and CSS illustrations only. Actual project photographs, schematics, PCB layouts, simulation screenshots and test evidence have not yet been added. They should be inserted after the project media folders are supplied and reviewed.
@@ -32,3 +33,7 @@ Project statuses are intentionally differentiated: prototype development, workin
 
 ## Vaccine Cooling Box
 Added a dedicated case-study page for the vaccine cooling box design exploration. It documents the nominal 10 L concept, Peltier and 12 V compressor approaches, PCM thermal buffering, design considerations and a proposed verification plan. The entry clearly identifies the work as design exploration and does not claim validated vaccine-storage performance.
+
+
+## Technical skills section
+The homepage includes six skill groups: electronics and circuit design, PCB design, embedded systems, engineering simulation and CAD, biomedical engineering, and prototyping and troubleshooting. The section notes that proficiency varies and is continuing to develop.
