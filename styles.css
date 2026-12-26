@@ -200,3 +200,27 @@ body:before{
 .skills-note{margin:20px 0 0;color:#7f9488;font-size:10px;letter-spacing:.15px}
 @media(max-width:850px){#skills .capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#skills .capability-grid{grid-template-columns:1fr}#skills .skill-card{min-height:0;padding:22px}#skills .skill-card p{min-height:0}}
+
+
+/* Interactive technical toolkit */
+#skills .skill-card{min-height:0;padding:0;overflow:hidden;transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease}
+#skills .skill-trigger{width:100%;min-height:220px;padding:25px 23px 22px;border:0;background:transparent;color:inherit;text-align:left;display:flex;flex-direction:column;align-items:flex-start;position:relative;cursor:pointer;font:inherit}
+#skills .skill-card-copy{display:flex;flex-direction:column;gap:10px;margin-top:22px;padding-right:10px}
+#skills .skill-card-copy strong{font-size:17px;line-height:1.35;color:var(--text,#fff)}
+#skills .skill-card-copy>span{font-size:11px;line-height:1.8;color:#a0b2a8}
+#skills .skill-toggle{position:absolute;right:22px;bottom:20px;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(139,218,180,.42);color:#c4e5d0;font-size:19px;line-height:1;transition:transform .2s ease,background .2s ease}
+#skills .skill-card.is-open{border-color:rgba(139,218,180,.72);box-shadow:0 18px 36px rgba(0,0,0,.28),0 0 25px rgba(139,218,180,.08)}
+#skills .skill-card.is-open .skill-trigger{min-height:190px}
+#skills .skill-card.is-open .skill-toggle{transform:rotate(45deg);background:rgba(139,218,180,.12)}
+#skills .skill-details{padding:0 23px 25px;border-top:1px solid rgba(139,218,180,.15);animation:skill-reveal .24s ease}
+#skills .detail-label{font:700 9px "DM Mono",monospace;letter-spacing:1.3px;color:#d6b477;margin-top:20px}
+#skills .detail-label-spaced{margin-top:23px}
+#skills .skill-details .tags{margin-top:10px}
+#skills .skill-details ul{margin:10px 0 0;padding-left:17px;display:grid;gap:7px}
+#skills .skill-details li{font-size:10px;line-height:1.65;color:#aebeb5}
+#skills .opamp-symbol{width:43px;height:34px;display:block;overflow:visible}
+#skills .skill-trigger:focus-visible{outline:2px solid #d6b477;outline-offset:-4px;border-radius:10px}
+@keyframes skill-reveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){#skills .skill-trigger{min-height:190px;padding:22px}#skills .skill-card.is-open .skill-trigger{min-height:175px}#skills .skill-details{padding:0 22px 22px}}
+/* Keep the Voltix sun clear of its project label. */
+.art-voltix .sun{top:88px;right:70px}
