@@ -642,3 +642,21 @@ body:before{
 .evidence-library-project-head>a:active{
   transform:translateY(1px);box-shadow:0 1px 0 #725a36,0 3px 8px rgba(0,0,0,.2);
 }
+
+
+/* Evidence library case-study buttons: green background with white label. */
+.evidence-library-project-head>a{
+  background:linear-gradient(145deg,#4f9865,#286b43);
+  border:1px solid #8fc59b;
+  color:#fff!important;
+  box-shadow:0 3px 0 #19492d,0 6px 14px rgba(0,0,0,.24);
+}
+.evidence-library-project-head>a:hover{
+  background:linear-gradient(145deg,#65ad78,#347d50);
+  color:#fff!important;
+  box-shadow:0 5px 0 #19492d,0 9px 18px rgba(0,0,0,.28);
+}
+.evidence-library-project-head>a:active{
+  color:#fff!important;
+  box-shadow:0 1px 0 #19492d,0 3px 8px rgba(0,0,0,.2);
+}
