@@ -12,13 +12,14 @@ Responsive dark-themed portfolio for a Biomedical Engineering student at the Mal
 - `project-vaccine-cooler.html` — vaccine cooling box design exploration.
 - `project-voltix.html` — Voltix crop-drying concept.
 - `project-temp-uniformity.html` — Temperature Uniformity Breakout Module.
-- `project-neonatal-suction-kit.html` — Neonatal Suctioning Training Kit, developed with NEST360 support.
+- `project-neonatal-suction-kit.html` — working Neonatal Suctioning Training Kit prototype, developed through the MUBAS Design Studio with NEST360 support.
+- `project-oxygen-predictive-maintenance.html` — concept-stage oxygen concentrator predictive-maintenance proposal.
 
 ## Build With Evidence
 The evidence library organises material by project and development stage: understanding needs, design concepts, system design, schematics and PCB design, prototype and testing, simulation, and technical documentation. Items are marked as not uploaded until real files are added. Do not present placeholder material as evidence or invent test results.
 
 ## Neonatal Suctioning Training Kit
-A training-focused prototype combining Arduino-based electronics, LDR sensing and audio feedback. It is presented as a clinical skills training aid, not a patient-use suction device.
+A working training-aid prototype combining Arduino-based control, LDR optical sensing, LED feedback and DFPlayer voice prompts. Presented to nursing educators at St Joseph College of Nursing; educator feedback identified washable silicone components and easier cleaning as design priorities. It is not a patient-use suction device.
 
 ## Temperature Uniformity Breakout Module
 The module is a reusable thermal-validation tool for multiple thermal systems, not a MOMS-only design. Its hardware and Arduino library are maintained in separate repositories:
@@ -37,3 +38,11 @@ Actual project photographs, schematics, PCB layouts, simulation screenshots, fir
 
 ## Publishing
 GitHub Pages should publish from the `main` branch, root folder.
+
+
+## Portfolio accuracy updates
+- The MOMS page identifies Version 3 as a rigid metal-framed build in fabrication and lists the engineering verification still required.
+- The IV drip monitor is described as a working LED/LDR and OLED prototype tested under drip and no-drip conditions; load-cell integration remains future work.
+- The 10 L Peltier vaccine-cooling prototype reached approximately 15–17°C, below the required 2–8°C range. It is not vaccine-ready.
+- Oxygen-concentrator predictive maintenance is a concept based on compressor temperature, operating runtime, compressor condition and oxygen purity. No deployed system or predictive algorithm is claimed.
+- QECH attachment activities are described as supervised work during a three-month 2026 industrial attachment.
