@@ -303,3 +303,21 @@ body:before{
 .project-module .project-art{background:radial-gradient(circle at center,#315746,#14241f 72%)}
 .thermal-module{filter:drop-shadow(0 0 22px #9bc7a733)}
 @media(max-width:760px){.project-module{grid-column:span 1}.project-module .project-art{height:220px;min-height:220px}}
+
+
+/* Full-width project evidence action bar */
+.document-browse-button{
+  display:flex;align-items:center;justify-content:space-between;
+  width:100vw;min-height:1.5cm;box-sizing:border-box;
+  margin:30px 0 0 calc(50% - 50vw);padding:0 5vw;
+  border:1px solid rgba(197,163,106,.55);
+  border-left:0;border-right:0;border-radius:0;
+  background:linear-gradient(100deg,#b99a62,#d0b27b);
+  color:#17130c!important;text-decoration:none;
+  font:800 11px "DM Mono",monospace;letter-spacing:1px;
+  box-shadow:0 5px 0 rgba(0,0,0,.25);
+  transition:filter .18s ease,transform .18s ease;
+}
+.document-browse-button:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.document-browse-button span{font-size:17px}
+@media(max-width:600px){.document-browse-button{min-height:1.5cm;padding:0 18px;font-size:10px}}
