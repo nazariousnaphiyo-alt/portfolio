@@ -20,7 +20,7 @@
     toc.appendChild(link);
     const evidence = document.createElement("a");
     evidence.className = "section-evidence-link";
-    evidence.href = "evidence.html?project=" + encodeURIComponent(slug) + "&section=" + encodeURIComponent(id);
+    evidence.href = "build-with-evidence.html#" + encodeURIComponent(slug) + "&section=" + encodeURIComponent(id);
     evidence.textContent = "↗ Supporting documents & evidence";
     section.appendChild(evidence);
   });
@@ -30,7 +30,7 @@
   if (aside) {
     const p = document.createElement("p");
     const a = document.createElement("a");
-    a.href = "evidence.html?project=" + encodeURIComponent(slug);
+    a.href = "build-with-evidence.html#" + encodeURIComponent(slug);
     a.textContent = "Open this project’s evidence library ↗";
     p.appendChild(a);
     aside.appendChild(p);
