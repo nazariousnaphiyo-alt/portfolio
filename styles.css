@@ -660,3 +660,40 @@ body:before{
   color:#fff!important;
   box-shadow:0 1px 0 #19492d,0 3px 8px rgba(0,0,0,.2);
 }
+
+
+/* Add a small sleeping baby silhouette inside the MOMS incubator illustration. */
+.incubator-body span{
+  position:relative;
+  display:block;
+  width:92px;
+  height:36px;
+  border:0;
+  border-radius:0;
+  transform:none;
+}
+.incubator-body span:before{
+  content:"";
+  position:absolute;
+  left:10px;
+  top:5px;
+  width:21px;
+  height:21px;
+  border-radius:50%;
+  background:#f2d8bd;
+  border:2px solid #fff0d9;
+  box-shadow:0 0 10px rgba(242,216,189,.25);
+}
+.incubator-body span:after{
+  content:"";
+  position:absolute;
+  left:28px;
+  top:15px;
+  width:53px;
+  height:17px;
+  border-radius:55% 45% 48% 52%;
+  background:linear-gradient(145deg,#f2d8bd,#d5b18d);
+  border:1px solid #fff0d9;
+  transform:rotate(-5deg);
+  box-shadow:inset -8px -3px 0 rgba(150,111,83,.12);
+}
