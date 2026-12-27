@@ -345,3 +345,16 @@ body:before{
 @media(max-width:760px){
   .project-card .art-uniformity{height:220px;min-height:220px}
 }
+
+/* Project evidence button: span the full available section width on mobile and desktop. */
+#projects .section-heading-side{width:100%;max-width:none;align-self:stretch}
+#projects .button-evidence{
+  display:flex;width:100%;min-height:1.5cm;box-sizing:border-box;
+  align-items:center;justify-content:space-between;padding:0 22px;
+  border-radius:8px;margin:0;
+}
+@media(max-width:760px){
+  #projects .section-heading{display:flex;flex-direction:column;align-items:stretch;gap:18px}
+  #projects .section-heading-side{width:100%;max-width:none;align-items:stretch}
+  #projects .button-evidence{width:100%;min-height:1.5cm;align-self:stretch}
+}
