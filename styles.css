@@ -260,7 +260,7 @@ body:before{
 .repo-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
 .repo-links a{font:10px var(--mono);color:#cbb27f;text-decoration:none;border-bottom:1px solid #806e4c;padding-bottom:3px}
 .repo-links a:hover{color:#e2d0a7}
-.project-module{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr}
+.project-module{grid-column:span 1;display:block}.project-module .project-art{height:230px;min-height:230px}
 .project-module .project-art{height:100%;min-height:300px}
 .case-hero{padding-bottom:34px}
 .case-hero h1{font-size:clamp(40px,5vw,64px);letter-spacing:-2.8px}
@@ -287,9 +287,19 @@ body:before{
  .section-heading-side{max-width:none;width:100%}
  .section-heading{align-items:flex-start;flex-direction:column}
  .project-module{grid-column:span 1;grid-template-columns:1fr}
- .project-module .project-art{min-height:220px}
+ .project-module .project-art{min-height:220px;height:220px}
  .evidence-grid{grid-template-columns:1fr}
  .case-toc{position:relative;top:auto}
  .case-aside{position:static}
  .hero-actions{flex-wrap:wrap}
 }
+
+/* ZIP candidate integration: preserve the green/golden engineering palette */
+:root{--accent:#9bc7a7;--blue:#c5a36a;--gold:#c5a36a}
+.gradient-text{background:linear-gradient(100deg,#b9d6b1,#d0b27b);-webkit-background-clip:text;background-clip:text}
+.nav a:hover,.footer a:hover{color:var(--accent)}
+.project-card:hover{border-color:#779b7c}
+.project-status{color:#c5a36a}
+.project-module .project-art{background:radial-gradient(circle at center,#315746,#14241f 72%)}
+.thermal-module{filter:drop-shadow(0 0 22px #9bc7a733)}
+@media(max-width:760px){.project-module{grid-column:span 1}.project-module .project-art{height:220px;min-height:220px}}
