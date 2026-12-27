@@ -624,3 +624,21 @@ body:before{
  .evidence-library-project-head>a{padding:8px 0}
  .evidence-section-title{margin-top:32px}
 }
+
+/* Make each case-study action a clearly visible button against the project panel. */
+.evidence-library-project-head>a{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:10px 14px;border:1px solid #e0c58e;border-radius:5px;
+  background:linear-gradient(145deg,#d8bd89,#ad8952);
+  color:#1a160f!important;font:800 9px var(--mono);letter-spacing:.65px;
+  text-decoration:none;box-shadow:0 3px 0 #725a36,0 6px 14px rgba(0,0,0,.2);
+  transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;
+}
+.evidence-library-project-head>a:hover{
+  color:#17130c!important;background:linear-gradient(145deg,#ead4a6,#c5a36a);
+  filter:brightness(1.04);transform:translateY(-2px);
+  box-shadow:0 5px 0 #725a36,0 9px 18px rgba(0,0,0,.25);text-decoration:none;
+}
+.evidence-library-project-head>a:active{
+  transform:translateY(1px);box-shadow:0 1px 0 #725a36,0 3px 8px rgba(0,0,0,.2);
+}
