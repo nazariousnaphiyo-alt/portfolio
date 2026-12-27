@@ -329,3 +329,19 @@ body:before{
 .suction-screen{position:absolute;left:18px;top:20px;width:78px;height:42px;display:grid;place-items:center;background:#0c1712;border:1px solid #9bc7a7;color:#b6c99b;text-align:center;font:8px "DM Mono",monospace;line-height:1.4}
 .suction-control{position:absolute;right:23px;top:27px;width:26px;height:26px;border-radius:50%;border:5px solid #b99a62;background:#17231b;box-shadow:0 0 12px #c5a36a55}
 .suction-tube{position:absolute;left:92px;bottom:15px;width:68px;height:42px;border:3px solid #c5a36a;border-left:0;border-bottom:0;border-radius:0 28px 0 0;transform:rotate(8deg)}
+
+
+/* Project 06 and 07 artwork corrections */
+.art-voltix .greenhouse{margin-top:24px}
+.art-voltix .greenhouse:before{
+  top:-18px;height:18px;transform:none;
+  border:2px solid #a8d8b7;border-bottom:0;
+  background:rgba(164,217,183,.10);
+}
+.art-voltix .sun{top:82px;right:70px}
+/* Thermal validation uses the same balanced card proportions as the other projects. */
+.project-card .art-uniformity{height:276px;min-height:276px}
+.project-card .art-uniformity .uniformity-board{flex:0 0 auto}
+@media(max-width:760px){
+  .project-card .art-uniformity{height:220px;min-height:220px}
+}
