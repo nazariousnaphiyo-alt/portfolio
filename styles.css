@@ -534,3 +534,18 @@ body:before{
   #projects .project-evidence-cta .button-evidence::before,
   #projects .evidence-cta-action b{transition:none}
 }
+
+/* Center the primary evidence-library message and give it clear emphasis. */
+#projects .evidence-cta-copy{
+  align-items:center;
+  text-align:center;
+}
+#projects .evidence-cta-copy strong{
+  width:100%;
+  text-align:center;
+  font-weight:900;
+}
+#projects .evidence-cta-copy small{
+  width:100%;
+  text-align:center;
+}
