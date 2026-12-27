@@ -37,3 +37,7 @@ Added a dedicated case-study page for the vaccine cooling box design exploration
 
 ## Technical skills section
 The homepage includes six skill groups: electronics and circuit design, PCB design, embedded systems, engineering simulation and CAD, biomedical engineering, and prototyping and troubleshooting. The section notes that proficiency varies and is continuing to develop.
+
+
+## MOMS engineering repository
+The MOMS case study now links to a dedicated engineering repository containing the system overview, design targets, hardware and mechanical notes, firmware architecture, preliminary risk-management topics, and a verification plan. [Open MOMS-Neonatal-Incubator](https://github.com/nazariousnaphiyo-alt/MOMS-Neonatal-Incubator).
