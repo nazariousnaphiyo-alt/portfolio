@@ -12,9 +12,13 @@ Responsive dark-themed portfolio for a Biomedical Engineering student at the Mal
 - `project-vaccine-cooler.html` — vaccine cooling box design exploration.
 - `project-voltix.html` — Voltix crop-drying concept.
 - `project-temp-uniformity.html` — Temperature Uniformity Breakout Module.
+- `project-neonatal-suction-kit.html` — Neonatal Suctioning Training Kit, developed with NEST360 support.
 
 ## Build With Evidence
 The evidence library organises material by project and development stage: understanding needs, design concepts, system design, schematics and PCB design, prototype and testing, simulation, and technical documentation. Items are marked as not uploaded until real files are added. Do not present placeholder material as evidence or invent test results.
+
+## Neonatal Suctioning Training Kit
+A training-focused prototype combining Arduino-based electronics, LDR sensing and audio feedback. It is presented as a clinical skills training aid, not a patient-use suction device.
 
 ## Temperature Uniformity Breakout Module
 The module is a reusable thermal-validation tool for multiple thermal systems, not a MOMS-only design. Its hardware and Arduino library are maintained in separate repositories:
