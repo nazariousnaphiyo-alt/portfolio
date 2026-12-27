@@ -697,3 +697,27 @@ body:before{
   transform:rotate(-5deg);
   box-shadow:inset -8px -3px 0 rgba(150,111,83,.12);
 }
+
+
+/* MOMS case study: replace remaining blue accent text with the portfolio's green palette. */
+body[data-case-project="moms"]{
+  --blue:#9bc7a7;
+  --accent:#9bc7a7;
+}
+body[data-case-project="moms"] .gradient-text{
+  background:linear-gradient(100deg,#b9d6b1,#83b89b);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+body[data-case-project="moms"] a{
+  color:#9bc7a7;
+}
+body[data-case-project="moms"] a:hover{
+  color:#c2e2c5;
+}
+body[data-case-project="moms"] .case-kicker,
+body[data-case-project="moms"] .case-status,
+body[data-case-project="moms"] .case-content strong,
+body[data-case-project="moms"] .case-aside strong{
+  color:#9bc7a7;
+}
