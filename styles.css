@@ -321,3 +321,11 @@ body:before{
 .document-browse-button:hover{filter:brightness(1.08);transform:translateY(-2px)}
 .document-browse-button span{font-size:17px}
 @media(max-width:600px){.document-browse-button{min-height:1.5cm;padding:0 18px;font-size:10px}}
+
+
+/* Neonatal suctioning training kit project illustration */
+.art-suction{background:radial-gradient(circle at 50% 48%,#315746,#14241f 72%)}
+.suction-kit-visual{width:190px;height:130px;position:relative;border:1px solid #b6c99b;border-radius:10px;background:linear-gradient(145deg,#263f31,#101d18);box-shadow:0 0 42px #9bc7a733}
+.suction-screen{position:absolute;left:18px;top:20px;width:78px;height:42px;display:grid;place-items:center;background:#0c1712;border:1px solid #9bc7a7;color:#b6c99b;text-align:center;font:8px "DM Mono",monospace;line-height:1.4}
+.suction-control{position:absolute;right:23px;top:27px;width:26px;height:26px;border-radius:50%;border:5px solid #b99a62;background:#17231b;box-shadow:0 0 12px #c5a36a55}
+.suction-tube{position:absolute;left:92px;bottom:15px;width:68px;height:42px;border:3px solid #c5a36a;border-left:0;border-bottom:0;border-radius:0 28px 0 0;transform:rotate(8deg)}
