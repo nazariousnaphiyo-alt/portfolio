@@ -1,40 +1,30 @@
-# Nazarious Naphiyo — Engineering Portfolio (Version 9)
+# Nazarious Naphiyo — Engineering Portfolio
 
-A responsive engineering portfolio for a Biomedical Engineering student at the Malawi University of Business and Applied Sciences (MUBAS). Version 9 adds a warm green-and-gold visual system, clearer project calls to action, dedicated technical case studies, section navigation and a central project evidence library.
+Responsive dark-themed portfolio for a Biomedical Engineering student at the Malawi University of Business and Applied Sciences (MUBAS).
 
-## Website structure
-- `index.html` — portfolio homepage, profile, skills, engineering approach, projects, experience and contact.
-- `styles.css` — responsive visual system and components.
-- `script.js` — homepage navigation and interactive skills.
-- `case-study.js` — case-study section navigation and section-specific evidence links.
-- `evidence.html` — central evidence library and PDF viewer.
+## Main pages
+- `index.html` — profile, technical skills, engineering approach, selected projects, experience and contact.
+- `build-with-evidence.html` — project-organised technical evidence library.
 - `project-moms.html` — MOMS neonatal incubator prototype.
 - `project-acoustic.html` — abdominal acoustic monitoring concept.
-- `project-iv-monitor.html` — IV fluid monitoring working prototype.
-- `project-water-controller.html` — automated water-level controller prototype.
+- `project-iv-monitor.html` — IV fluid monitoring prototype.
+- `project-water-controller.html` — water-level controller.
 - `project-vaccine-cooler.html` — vaccine cooling box design exploration.
 - `project-voltix.html` — Voltix crop-drying concept.
-- `project-temperature-uniformity.html` — reusable temperature-uniformity breakout module.
+- `project-temp-uniformity.html` — Temperature Uniformity Breakout Module.
 
-## Evidence library
-Each case-study section links to its corresponding evidence area. When supporting PDFs are added, link them using:
-`evidence.html?file=evidence/<project>/<document>.pdf`
-
-Suggested evidence folders:
-- `evidence/moms/`
-- `evidence/acoustic/`
-- `evidence/iv-monitor/`
-- `evidence/water-controller/`
-- `evidence/vaccine-cooler/`
-- `evidence/voltix/`
-- `evidence/temperature-uniformity/`
-
-Use `Pictures/` or `Pics/` for photographs and `Schematics/` for circuit diagrams when the project files are supplied. Do not add placeholder photographs or claim test results that have not been measured.
+## Build With Evidence
+The evidence library organises material by project and development stage: understanding needs, design concepts, system design, schematics and PCB design, prototype and testing, simulation, and technical documentation. Items are marked as not uploaded until real files are added. Do not present placeholder material as evidence or invent test results.
 
 ## Temperature Uniformity Breakout Module
-This is a reusable thermal-validation project, not a MOMS-only module.
+The module is a reusable thermal-validation tool for multiple thermal systems, not a MOMS-only design. Its hardware and Arduino library are maintained in separate repositories:
 - Hardware: https://github.com/nazariousnaphiyo-alt/Temperature-Uniformity-Breakout-Module
 - Arduino library: https://github.com/nazariousnaphiyo-alt/Temperature-Uniformity-Breakout-Arduino-Library
+
+The module project card is positioned immediately beside Voltix (Agriculture) in the desktop two-column project grid. On narrow screens, the cards stack vertically for readability.
+
+## Evidence still to add
+Actual project photographs, schematics, PCB layouts, simulation screenshots, firmware files, test procedures and measured results will be integrated as they are supplied and verified.
 
 ## Contact
 - Email: nazariousnaphiyo@gmail.com
@@ -42,4 +32,4 @@ This is a reusable thermal-validation project, not a MOMS-only module.
 - GitHub: https://github.com/nazariousnaphiyo-alt
 
 ## Publishing
-GitHub Pages should publish from the `main` branch, root folder. All linked HTML, CSS and JavaScript files must remain in the repository root unless their paths are updated in the pages.
+GitHub Pages should publish from the `main` branch, root folder.
