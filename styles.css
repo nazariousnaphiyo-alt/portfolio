@@ -224,3 +224,72 @@ body:before{
 @media(max-width:600px){#skills .skill-trigger{min-height:190px;padding:22px}#skills .skill-card.is-open .skill-trigger{min-height:175px}#skills .skill-details{padding:0 22px 22px}}
 /* Keep the Voltix sun clear of its project label. */
 .art-voltix .sun{top:88px;right:70px}
+
+
+/* VERSION 9 — warm engineering palette, clearer hierarchy and tactile actions */
+:root{--accent:#9bc7a7;--blue:#b99a62;--gold:#c5a36a;--rose:#c88f91}
+.gradient-text{background:linear-gradient(100deg,#b9d6b1,#d0b27b);-webkit-background-clip:text;background-clip:text}
+.nav .nav-contact{color:var(--accent);border-color:#55745e}
+.button{position:relative;box-shadow:0 4px 0 rgba(0,0,0,.38);transform:translateY(0);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.button:hover{transform:translateY(-3px);box-shadow:0 7px 0 rgba(0,0,0,.34);filter:brightness(1.06)}
+.button:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.4)}
+.button-primary{background:linear-gradient(145deg,#b5d5ae,#83b89b);color:#09140f;border:1px solid #c8e1c0}
+.button-evidence{background:linear-gradient(145deg,#cbb27f,#987c4d);color:#17130c;border:1px solid #ddc99d}
+.section-heading-side{display:flex;flex-direction:column;align-items:flex-start;gap:14px;max-width:340px}
+.section-heading-side p{margin:0}
+.project-card{border-radius:8px;overflow:hidden}
+.project-card:hover{border-color:#779b7c;box-shadow:0 18px 45px #0005}
+.project-info{padding:24px}
+.project-info h3{line-height:1.35}
+.text-link{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:12px 17px;border-radius:4px;background:linear-gradient(145deg,#b5d5ae,#83b89b);color:#0b1710!important;font:800 11px var(--mono);letter-spacing:.5px;text-decoration:none;box-shadow:0 5px 0 #405c48;transition:.18s}
+.text-link:hover{transform:translateY(-3px);box-shadow:0 8px 0 #405c48}
+.text-link:active{transform:translateY(2px);box-shadow:0 2px 0 #405c48}
+.project-status{color:#c5a36a}
+.project-art{border-bottom:1px solid #293c36}
+.art-moms,.art-control,.art-uniformity{background:radial-gradient(circle at 50% 45%,#315746,#14241f 72%)}
+.art-sensor{background:radial-gradient(circle,#354b39,#101b18 70%)}
+.art-iv{background:radial-gradient(circle,#4a4a35,#171b16 70%)}
+.art-vaccine{background:radial-gradient(circle,#51452e,#1b1c16 70%)}
+.art-voltix{background:radial-gradient(circle,#4d5837,#171d17 70%)}
+.art-uniformity{position:relative}
+.uniformity-board{width:190px;height:126px;border:2px solid #b6c99b;border-radius:9px;background:linear-gradient(145deg,#263f31,#101d18);box-shadow:0 0 45px #9bc7a733;display:flex;align-items:center;justify-content:center;gap:13px;position:relative}
+.uniformity-board:before,.uniformity-board:after{content:"";position:absolute;inset:12px;border:1px dashed #779b7c55;border-radius:5px}
+.uniformity-board i{width:11px;height:11px;border-radius:50%;background:#cbb27f;box-shadow:0 0 14px #cbb27f88;z-index:1}
+.uniformity-board b{font:700 20px var(--mono);color:#d9e8ce;z-index:1}
+.board-chip{position:absolute;top:8px;left:10px;font:8px var(--mono);color:#b6c99b;z-index:1}
+.repo-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+.repo-links a{font:10px var(--mono);color:#cbb27f;text-decoration:none;border-bottom:1px solid #806e4c;padding-bottom:3px}
+.repo-links a:hover{color:#e2d0a7}
+.project-module{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr}
+.project-module .project-art{height:100%;min-height:300px}
+.case-hero{padding-bottom:34px}
+.case-hero h1{font-size:clamp(40px,5vw,64px);letter-spacing:-2.8px}
+.case-toc{position:sticky;top:12px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;padding:12px;margin:0 0 28px;background:#0e1714ed;border:1px solid #33483a;border-radius:6px;backdrop-filter:blur(12px)}
+.case-toc a{font:9px var(--mono);color:#b7c6b2;text-decoration:none;padding:7px 9px;border:1px solid #2b4032;border-radius:3px}
+.case-toc a:hover,.case-toc a:focus{color:#0c1710;background:#b5d5ae}
+.case-content section{scroll-margin-top:90px}
+.section-evidence-link{display:inline-flex;gap:8px;align-items:center;margin-top:15px;padding:8px 11px;border:1px solid #67583a;border-radius:3px;color:#d3b77e;text-decoration:none;font:9px var(--mono)}
+.section-evidence-link:hover{background:#c5a36a;color:#17130c}
+.case-aside a,.case-content a{color:#c5a36a}
+.case-aside{position:sticky;top:18px;align-self:start}
+.evidence-hero{padding:78px 0 45px}
+.evidence-intro{max-width:760px;color:#aab8ad}
+.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:35px 0 70px}
+.evidence-card{background:#101a15;border:1px solid #304436;border-radius:7px;padding:22px}
+.evidence-card h3{margin:0 0 8px}
+.evidence-card p{font-size:12px;color:#9cac9f}
+.evidence-card a{color:#c5a36a}
+.evidence-empty{padding:10px 12px;border-left:2px solid #c5a36a;background:#1b1b14;color:#c7b995;font-size:11px}
+.evidence-viewer{width:100%;min-height:65vh;border:1px solid #34483a;background:#101713;border-radius:6px}
+.evidence-file-list{display:grid;gap:8px}
+.evidence-file-list a{display:block;padding:10px;border:1px solid #33483a;text-decoration:none;border-radius:3px}
+@media(max-width:760px){
+ .section-heading-side{max-width:none;width:100%}
+ .section-heading{align-items:flex-start;flex-direction:column}
+ .project-module{grid-column:span 1;grid-template-columns:1fr}
+ .project-module .project-art{min-height:220px}
+ .evidence-grid{grid-template-columns:1fr}
+ .case-toc{position:relative;top:auto}
+ .case-aside{position:static}
+ .hero-actions{flex-wrap:wrap}
+}
