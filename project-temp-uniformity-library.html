@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Temperature Uniformity Breakout Arduino Library — embedded software for multi-point thermal measurement and warm-up assessment by Nazarious Naphiyo.">
+<title>Temperature Uniformity Breakout Arduino Library | Nazarious Naphiyo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="page-glow"></div>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">N<span>.</span></span><span>NAZARIOUS NAPHIYO</span></a>
+<nav class="nav"><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#projects">Projects</a><a href="build-with-evidence.html">Build With Evidence</a><a class="nav-contact" href="index.html#contact">Contact ↗</a></nav>
+</header>
+<main class="section-wrap">
+<div class="case-hero">
+<div class="breadcrumb"><a href="index.html">Portfolio</a> / Independent software project</div>
+<div class="case-kicker">10 / EMBEDDED SOFTWARE · ARDUINO LIBRARY</div>
+<h1>Temperature Uniformity Breakout Arduino Library</h1>
+<p class="case-lead">A dedicated embedded software library that turns the Temperature Uniformity Breakout PCB into a configurable tool for multi-point temperature measurement, chamber analysis and warm-up response assessment.</p>
+<div class="case-meta"><span>EMBEDDED C/C++</span><span>ARDUINO NANO EVERY</span><span>LIBRARY V0.3.0</span></div>
+<a class="document-browse-button" href="https://github.com/nazariousnaphiyo-alt/Temperature-Uniformity-Breakout-Arduino-Library" target="_blank" rel="noreferrer">OPEN ARDUINO LIBRARY REPOSITORY <span>↗</span></a>
+</div>
+<div class="case-layout">
+<div class="case-content">
+<section><h2>Project overview</h2>
+<p>This repository contains the software component of the Temperature Uniformity Breakout system. It is maintained as an independent Arduino library rather than embedding the firmware as a one-off sketch. The library provides a reusable interface for configuring the board's NTC channels, collecting readings, analysing chamber temperature distribution and operating the board's built-in user interface.</p>
+<p>The library is designed for the dedicated breakout PCB and its fixed hardware mapping. It is not a generic library for connecting arbitrary external sensors or remapping the board's multiplexer pins.</p></section>
+<section><h2>Hardware-aware architecture</h2>
+<p>The target board uses an Arduino Nano Every, a CD74HC4067 analogue multiplexer and nine populated 10 kΩ NTC measurement channels. The library handles the board pin mapping internally. In an application sketch, the user selects physical channel identifiers such as NTC1, NTC2 or NTC9 and assigns each an intended role and location label.</p>
+<ul><li><strong>Sensor channels:</strong> NTC1–NTC9 map to the nine populated multiplexer inputs.</li>
+<li><strong>Sensor roles:</strong> chamber sensors contribute to chamber analysis; an ambient-reference sensor is kept separate.</li>
+<li><strong>Location labels:</strong> channels can be labelled with measurement positions such as centre, upper shelf or ambient.</li>
+<li><strong>Board services:</strong> the library manages the OLED, buttons, buzzer and optional microSD interface.</li></ul>
+</section>
+<section><h2>Measurement and analysis</h2>
+<ul>
+<li><strong>Configurable NTC model:</strong> set nominal resistance, Beta value, nominal temperature and divider parameters to match the thermistor used.</li>
+<li><strong>Signal acquisition:</strong> multiplexer selection, ADC settling and sample averaging are handled by the library.</li>
+<li><strong>Fault classification:</strong> open-circuit, short-circuit and invalid readings are identified.</li>
+<li><strong>Chamber statistics:</strong> calculate minimum, maximum, average and temperature spread from valid chamber sensors.</li>
+<li><strong>Individual assessment:</strong> evaluate each configured chamber sensor against the target band and calculate deviations from the chamber average and target.</li>
+<li><strong>Ambient separation:</strong> ambient-reference readings are not mixed into chamber statistics.</li>
+</ul>
+<p>Individual sensor status is retained so a chamber average cannot conceal a local reading outside the configured acceptance band.</p></section>
+<section><h2>Warm-up response assessment</h2>
+<p>The library includes a warm-up workflow that records the initial ambient and chamber conditions, monitors the configured chamber sensors and measures the response toward a target temperature. It tracks elapsed time, target-band entry, maximum chamber temperature, maximum overshoot and the temperature envelope during the stability period.</p>
+<p>A stable result is not declared while any configured chamber sensor is invalid. If a chamber sensor leaves the target band or becomes invalid during the required stable period, the stability timer resets. This makes the stability decision dependent on all configured chamber measurement points rather than a single average.</p></section>
+<section><h2>Operator interface and data logging</h2>
+<ul>
+<li><strong>OLED:</strong> four display pages provide an overview, physical sensor groups and test settings/warm-up information.</li>
+<li><strong>Buttons:</strong> OK cycles pages and controls the warm-up test from the settings page; SET(+) and SET(-) adjust the target in 0.1 °C steps while the test is idle.</li>
+<li><strong>Serial Monitor:</strong> live readings and assessment information are available through the standard Serial interface. A serial command parser is not part of this version.</li>
+<li><strong>microSD:</strong> when a card is present, the library writes CSV data to TEMPLOG.CSV during a running test, including sensor readings, status, chamber statistics and warm-up metrics.</li>
+<li><strong>Standalone operation:</strong> the board remains usable without an SD card.</li>
+</ul>
+<p>The PCB does not include a real-time clock, so log records use elapsed time rather than calendar date and time.</p></section>
+<section><h2>Library structure</h2>
+<p>The source is separated into modules for the public API, board-specific multiplexer handling, sensor configuration and acquisition, temperature calculations, analysis and board services. The repository also includes an example sketch, architecture documentation and an Arduino compile workflow.</p>
+<p>The public interface provides functions for initialisation, NTC parameter configuration, enabling and disabling channels, sampling configuration, target configuration, reading sensor data, retrieving assessments and starting or stopping warm-up tests.</p></section>
+<section><h2>Development status and verification</h2>
+<p>The repository is currently at development version 0.3.0. The software implementation and repository documentation are in place. Physical verification on a fabricated and assembled board remains a separate required stage; this case study does not claim completed bench validation or measured thermal performance.</p>
+<div class="case-callout"><strong>Configuration that must be verified:</strong> the example NTC Beta value is a placeholder and must be replaced with the actual thermistor datasheet value or a calibrated value. The current OLED implementation assumes an SSD1306-compatible 128×64 display at I²C address 0x3C; the physical display controller and address must be confirmed before relying on the display implementation.</div>
+<p>Compilation workflow results should be checked in the repository's GitHub Actions before treating the current revision as build-verified. The next engineering step is to test the library on the physical board, confirm the sensor model and OLED compatibility, and compare readings against a suitable reference instrument.</p></section>
+<section><h2>Relationship to the hardware project</h2>
+<p>This library is an independent software deliverable that supports the Temperature Uniformity Breakout Module hardware. The hardware repository contains the KiCad design and board evidence; this repository contains the embedded software, API, examples and software documentation.</p>
+<p><a href="https://github.com/nazariousnaphiyo-alt/Temperature-Uniformity-Breakout-Module" target="_blank" rel="noreferrer">Temperature Uniformity Breakout Module — Hardware repository ↗</a></p>
+<p><a href="https://github.com/nazariousnaphiyo-alt/Temperature-Uniformity-Breakout-Arduino-Library" target="_blank" rel="noreferrer">Temperature Uniformity Breakout — Arduino Library ↗</a></p></section>
+<a class="case-back" href="index.html#projects">← Back to all projects</a>
+</div>
+<aside class="case-aside"><h3>Project snapshot</h3>
+<p><strong>Type:</strong> Independent embedded software project</p>
+<p><strong>Platform:</strong> Arduino Nano Every</p>
+<p><strong>Hardware:</strong> Dedicated 9-channel NTC breakout PCB</p>
+<p><strong>Language:</strong> C/C++</p>
+<p><strong>Release:</strong> Development version 0.3.0</p>
+<p><strong>Status:</strong> Implementation in place · physical validation pending</p>
+<p><a href="https://github.com/nazariousnaphiyo-alt/Temperature-Uniformity-Breakout-Arduino-Library" target="_blank" rel="noreferrer">Library repository ↗</a></p>
+<p><a href="project-temp-uniformity.html">View associated hardware project ↗</a></p>
+</aside>
+</div>
+</main>
+<footer class="footer section-wrap case-footer"><a class="brand" href="index.html"><span class="brand-mark">N<span>.</span></span><span>NAZARIOUS NAPHIYO</span></a><span>© 2026 Nazarious Naphiyo</span><a href="#">BACK TO TOP ↑</a></footer>
+</body></html>
