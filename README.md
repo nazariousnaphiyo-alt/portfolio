@@ -11,7 +11,7 @@ Responsive dark-themed portfolio for a Biomedical Engineering student at the Mal
 - `project-water-controller.html` — water-level controller.
 - `project-vaccine-cooler.html` — vaccine cooling box design exploration.
 - `project-voltix.html` — Voltix crop-drying concept.
-- `project-temp-uniformity.html` — Temperature Uniformity Breakout Module.
+- `project-temp-uniformity.html` — Temperature Uniformity Breakout Module, including KiCad schematic and PCB design visuals.
 - `project-neonatal-suction-kit.html` — working Neonatal Suctioning Training Kit prototype, developed through the MUBAS Design Studio with NEST360 support.
 - `project-oxygen-predictive-maintenance.html` — concept-stage oxygen concentrator predictive-maintenance proposal.
 
