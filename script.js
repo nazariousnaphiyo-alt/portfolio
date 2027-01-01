@@ -13,18 +13,7 @@ if (toggle && nav) {
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 
-// Expand/collapse technical toolkit cards.
-document.querySelectorAll("#skills .skill-trigger").forEach(button => {
-  button.addEventListener("click", () => {
-    const card = button.closest(".skill-card");
-    const details = card?.querySelector(".skill-details");
-    if (!details) return;
-    const isOpen = button.getAttribute("aria-expanded") === "true";
-    button.setAttribute("aria-expanded", String(!isOpen));
-    details.hidden = isOpen;
-    card.classList.toggle("is-open", !isOpen);
-  });
-});
+// Technical toolkit cards remain fully visible; their header visuals animate independently.
 
 // Project cards are keyboard-accessible without interfering with their individual links.
 document.querySelectorAll(".project-card").forEach(card => {
